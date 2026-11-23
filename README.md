@@ -15,6 +15,7 @@ A curated list of **AI-powered software factories**: systems that automate multi
 Projects are listed for their **factory workflows**, not merely their ability to generate code.
 
 - [Warp](https://www.warp.dev/) — Agentic development environment with factory workflows and self-improvement practices. See [Warp's factory talk](https://www.youtube.com/watch?v=htM02KMNZnk&t=17730s).
+- [8090 Software Factory](https://www.8090.ai/) ([docs](https://docs.8090.ai/), [changelog](https://docs.8090.ai/resources/changelog)) — Requirements → blueprints → work orders → coding-agent execution and linked PRs, with feedback and traceability. November 10–16 updates added usage-cost administration, MCP connector controls, PR-linked agent chats, and configurable work-order statuses; implementation and merge still involve external coding agents and human review.
 - [OpenAI Symphony](https://openai.com/index/open-source-codex-orchestration-symphony/) — Issue-driven orchestration for autonomous software work.
 
 ## Factory-building platforms
@@ -44,6 +45,8 @@ Focused articles, talks, and walkthroughs about **end-to-end software factories*
 - [Software Factories at AI Engineer World's Fair 2026 — annotated talk notes](https://github.com/sidneyhori/aiewf-2026/blob/main/01-talks/software-factories-stream.md) — Links and summaries of software factory talks.
 
 ### YouTube talks and tutorials
+
+- [Building the Agentic Software Factory — Matan Grinberg and Thomas Dohmke (World Congress 2026)](https://www.wearedevelopers.com/events/world-congress-2026-north-america/sessions/1844-building-the-agentic) — Recorded discussion of agent-first software delivery, Git hosting, and review workflows (September 24; previously unlisted).
 
 - [Building your own software factory — Eric Zakariasson](https://www.youtube.com/watch?v=rnDm57Py54A) — Practical requirements for agent-driven development.
 - [What it actually takes to build a software factory — Tereza Tížková](https://www.youtube.com/watch?v=vGCJ7diEtrw) — The autonomous software lifecycle.
