@@ -18,6 +18,8 @@ Projects are listed for their **factory workflows**, not merely their ability to
 - [8090 Software Factory](https://www.8090.ai/) ([docs](https://docs.8090.ai/), [changelog](https://docs.8090.ai/resources/changelog)) — Requirements → blueprints → work orders → coding-agent execution and linked PRs, with feedback and traceability. November 10–16 updates added usage-cost administration, MCP connector controls, PR-linked agent chats, and configurable work-order statuses; implementation and merge still involve external coding agents and human review.
 - [OpenAI Symphony](https://openai.com/index/open-source-codex-orchestration-symphony/) — Issue-driven orchestration for autonomous software work.
 
+- [Tessl](https://tessl.io/) ([changelog](https://docs.tessl.io/changelog-web)) — GitHub issue-triggered factory with agent implementation, PR delivery, workflow loops and quality/cost metrics; humans review and merge (factory launch documented November 6, 2026).
+
 ## Factory-building platforms
 
 These are useful for constructing factory workflows, but should not be confused with complete autonomous software factories.
@@ -29,6 +31,9 @@ These are useful for constructing factory workflows, but should not be confused 
 Focused articles, talks, and walkthroughs about **end-to-end software factories** (not generic AI coding tutorials).
 
 ### Articles and technical write-ups
+
+- [How OpenAI’s Performance Factory keeps ChatGPT fast (Nov 19, 2026)](https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/) — Production case study: alert-driven diagnosis, adversarial review, proposed fixes, human deployment approval, and post-deployment recovery verification using durable task state.
+- [Software factories and code reviews with Harjot Gill (Nov 18, 2026)](https://newsletter.pragmaticengineer.com/p/software-factories-and-code-reviews) — Pragmatic Engineer interview on agent-driven delivery, verification loops, release risk and AI spending; practitioner perspective.
 
 - [Running a Software Factory Efficiently at Uber Scale — Uday Kiran Medisetty (Aug 27, 2026)](https://www.uber.com/us/en/blog/efficient-software-factory/) — Engineering case study on agent-driven SDLC adoption, skill execution at scale, and AI cost observability; operational lessons rather than a standalone factory product.
 
@@ -45,6 +50,8 @@ Focused articles, talks, and walkthroughs about **end-to-end software factories*
 - [Software Factories at AI Engineer World's Fair 2026 — annotated talk notes](https://github.com/sidneyhori/aiewf-2026/blob/main/01-talks/software-factories-stream.md) — Links and summaries of software factory talks.
 
 ### YouTube talks and tutorials
+
+- [AI Architect Reveals How Software Factories Actually Work — Florian Buetow (Nov 25, 2026)](https://metacast.app/podcast/beyond-coding/1Lw9eqpv/ai-architect-reveals-how-software-factories-actually-work/VB4Ke3we) — Beyond Coding episode on pipeline stages, governance, tracing, evaluations, stress testing and human approval gates.
 
 - [Building the Agentic Software Factory — Matan Grinberg and Thomas Dohmke (World Congress 2026)](https://www.wearedevelopers.com/events/world-congress-2026-north-america/sessions/1844-building-the-agentic) — Recorded discussion of agent-first software delivery, Git hosting, and review workflows (September 24; previously unlisted).
 
