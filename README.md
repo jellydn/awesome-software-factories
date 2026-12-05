@@ -19,6 +19,8 @@ Projects are listed for their **factory workflows**, not merely their ability to
 - [OpenAI Symphony](https://openai.com/index/open-source-codex-orchestration-symphony/) — Issue-driven orchestration for autonomous software work.
 
 - [Tessl](https://tessl.io/) ([changelog](https://docs.tessl.io/changelog-web)) — GitHub issue-triggered factory with agent implementation, PR delivery, workflow loops and quality/cost metrics; humans review and merge (factory launch documented November 6, 2026).
+- [Factory](https://factory.com/product/software-factory) — Droids turn tickets into PRs and can run automated code review and QA. In [Missions](https://docs.factory.com/missions/overview), a human approves the plan before execution and separate agents validate each milestone. See [Automations](https://docs.factory.com/automations/overview) for the ticket-to-PR and review workflows.
+- [Amp](https://ampcode.com/) — [Linear issues](https://ampcode.com/docs/integrations/linear) can start agents in isolated environments for triage or implementation. [GitHub subscriptions](https://ampcode.com/docs/integrations/github) return CI and review updates to the agent, and [Spaces](https://ampcode.com/docs/spaces) lets teammates steer parallel work and review results before shipping.
 
 ## Factory-building platforms
 
