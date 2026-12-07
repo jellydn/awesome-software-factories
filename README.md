@@ -14,7 +14,7 @@ A curated list of **AI-powered software factories**: systems that automate multi
 
 Projects are listed for their **factory workflows**, not merely their ability to generate code.
 
-- [Warp](https://www.warp.dev/) — Agentic development environment with factory workflows and self-improvement practices. See [Warp's factory talk](https://www.youtube.com/watch?v=htM02KMNZnk&t=17730s).
+- [Warp](https://www.warp.dev/) — Cloud software factory with triage, planning, implementation, review and self-improvement workflows. [Factory Blueprints](https://www.warp.dev/blog/factory-blueprints-a-new-format-for-defining-software-factories-as-code) (Dec 2, 2026) adds declarative stages, conditional transitions, configurable workers and human gates. See [Warp's factory talk](https://www.youtube.com/watch?v=htM02KMNZnk&t=17730s).
 - [8090 Software Factory](https://www.8090.ai/) ([docs](https://docs.8090.ai/), [changelog](https://docs.8090.ai/resources/changelog)) — Requirements → blueprints → work orders → coding-agent execution and linked PRs, with feedback and traceability. November 10–16 updates added usage-cost administration, MCP connector controls, PR-linked agent chats, and configurable work-order statuses; implementation and merge still involve external coding agents and human review.
 - [OpenAI Symphony](https://openai.com/index/open-source-codex-orchestration-symphony/) — Issue-driven orchestration for autonomous software work.
 
@@ -34,6 +34,8 @@ Focused articles, talks, and walkthroughs about **end-to-end software factories*
 
 ### Articles and technical write-ups
 
+- [Factory Blueprints: a new format for defining software factories as code (Dec 2, 2026)](https://www.warp.dev/blog/factory-blueprints-a-new-format-for-defining-software-factories-as-code) — Warp's declarative workflow graph, separating stage transitions and human gates from worker models, tools and environments; vendor documentation.
+
 - [How OpenAI’s Performance Factory keeps ChatGPT fast (Nov 19, 2026)](https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/) — Production case study: alert-driven diagnosis, adversarial review, proposed fixes, human deployment approval, and post-deployment recovery verification using durable task state.
 - [Software factories and code reviews with Harjot Gill (Nov 18, 2026)](https://newsletter.pragmaticengineer.com/p/software-factories-and-code-reviews) — Pragmatic Engineer interview on agent-driven delivery, verification loops, release risk and AI spending; practitioner perspective.
 
@@ -52,6 +54,8 @@ Focused articles, talks, and walkthroughs about **end-to-end software factories*
 - [Software Factories at AI Engineer World's Fair 2026 — annotated talk notes](https://github.com/sidneyhori/aiewf-2026/blob/main/01-talks/software-factories-stream.md) — Links and summaries of software factory talks.
 
 ### YouTube talks and tutorials
+
+- [Trust coding agents with formal verification (Dec 3, 2026)](https://www.warp.dev/events/trust-coding-agents-with-formal-verification) — Warp webinar resource page covering static checks, property-based testing, TLA+ models and automated verification loops; recording availability not verified.
 
 - [AI Architect Reveals How Software Factories Actually Work — Florian Buetow (Nov 25, 2026)](https://metacast.app/podcast/beyond-coding/1Lw9eqpv/ai-architect-reveals-how-software-factories-actually-work/VB4Ke3we) — Beyond Coding episode on pipeline stages, governance, tracing, evaluations, stress testing and human approval gates.
 
