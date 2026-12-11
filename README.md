@@ -7,6 +7,7 @@ A curated list of **AI-powered software factories**: systems that automate multi
 ## Contents
 - [Software factories](#software-factories)
 - [Factory-building platforms](#factory-building-platforms)
+- [Open standards & specifications](#open-standards--specifications)
 - [Learning resources](#learning-resources)
 - [Contributing](#contributing)
 
@@ -27,6 +28,12 @@ Projects are listed for their **factory workflows**, not merely their ability to
 These are useful for constructing factory workflows, but should not be confused with complete autonomous software factories.
 
 - [Kody](https://kody.codes/) ([source](https://github.com/kentcdodds/kody), [factory map](https://kody.codes/docs/kody-factory)) — Kent C. Dodds' shared cloud for AI agents: durable memory, reusable TypeScript packages, secrets, integrations, and scheduled/webhook-triggered jobs. A foundation for building software factory workflows, **not** an autonomous coding agent itself.
+
+## Open standards & specifications
+
+Specifications for defining software factories, separate from the runtimes that execute them.
+
+- [Open Factory Spec (OFS)](https://github.com/warpdotdev/open-factory-spec) — An open, declarative specification from Warp for defining software factories as code, including workflows, workers, execution environments, governance and benchmarks. An emerging specification, not a factory runtime.
 
 ## Learning resources
 
@@ -73,7 +80,7 @@ Focused articles, talks, and walkthroughs about **end-to-end software factories*
 
 A listed **software factory** should demonstrate several connected SDLC stages, repeatable autonomous workflows, validation gates, and a clear execution model. Projects that only offer chat, code completion, agent spawning, or generic orchestration do not qualify on their own.
 
-Factory-building platforms are labeled separately. Resources must directly address software factory design, operation, or real-world implementations.
+Factory-building platforms and open specifications are labeled separately. Resources must directly address software factory design, operation, or real-world implementations.
 
 ## Contributing
 
