@@ -7,6 +7,7 @@ A curated list of **AI-powered software factories**: systems that automate multi
 ## Contents
 - [Software factories](#software-factories)
 - [Factory-building platforms](#factory-building-platforms)
+- [Factory-supporting components](#factory-supporting-components)
 - [Learning resources](#learning-resources)
 - [Contributing](#contributing)
 
@@ -27,6 +28,14 @@ Projects are listed for their **factory workflows**, not merely their ability to
 These are useful for constructing factory workflows, but should not be confused with complete autonomous software factories.
 
 - [Kody](https://kody.codes/) ([source](https://github.com/kentcdodds/kody), [factory map](https://kody.codes/docs/kody-factory)) — Kent C. Dodds' shared cloud for AI agents: durable memory, reusable TypeScript packages, secrets, integrations, and scheduled/webhook-triggered jobs. A foundation for building software factory workflows, **not** an autonomous coding agent itself.
+
+## Factory-supporting components
+
+Tools with a documented integration interface for a specific factory lifecycle stage. These are not software factories or agent orchestrators.
+
+### Intake and triage
+
+- [Triaghe](https://github.com/jdx/triaghe) — Self-hosted GitHub inbox with tested, deterministic rules for filtering bot activity, surfacing human review requests and failed checks, and identifying merge-ready PRs. Its read-only JSON API for service tokens can supply intake signals to factory workflows; human acknowledgment remains explicit. Runs on Cloudflare Workers and D1. Does not implement or orchestrate coding agents.
 
 ## Learning resources
 
@@ -73,7 +82,7 @@ Focused articles, talks, and walkthroughs about **end-to-end software factories*
 
 A listed **software factory** should demonstrate several connected SDLC stages, repeatable autonomous workflows, validation gates, and a clear execution model. Projects that only offer chat, code completion, agent spawning, or generic orchestration do not qualify on their own.
 
-Factory-building platforms are labeled separately. Resources must directly address software factory design, operation, or real-world implementations.
+Factory-building platforms and narrowly scoped supporting components are labeled separately. Supporting components must cover a specific factory lifecycle stage and expose a documented integration interface; they do not qualify as factories themselves. Resources must directly address software factory design, operation, or real-world implementations.
 
 ## Contributing
 
