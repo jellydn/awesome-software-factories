@@ -1,6 +1,6 @@
 # Awesome Software Factories
 <!-- ALL-CONTRIBUTORS-BADGE:START - Do not remove or modify this section -->
-[![All Contributors](https://img.shields.io/badge/all_contributors-1-orange.svg?style=flat-square)](#contributors-)
+[![All Contributors](https://img.shields.io/badge/all_contributors-2-orange.svg?style=flat-square)](#contributors-)
 <!-- ALL-CONTRIBUTORS-BADGE:END -->
 
 A curated list of **AI-powered software factories**: systems that automate multiple stages of the software delivery lifecycle, from intake and planning through implementation, verification, review, and feedback.
@@ -138,6 +138,7 @@ Thanks goes to these wonderful people ([emoji key](https://allcontributors.org/e
   <tbody>
     <tr>
       <td align="center" valign="top" width="14.28%"><a href="https://propr.dev"><img src="https://avatars.githubusercontent.com/u/829273?v=4&size=100" width="100px" height="100px" alt="Rinalds Uzkalns"/><br /><sub><b>Rinalds Uzkalns</b></sub></a><br /><a href="https://github.com/jellydn/awesome-software-factories/commits?author=integry" title="Documentation">📖</a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://productsway.com/"><img src="https://avatars.githubusercontent.com/u/870029?v=4&size=100" width="100px" height="100px" alt="Dung Duc Huynh (Kaka)"/><br /><sub><b>Dung Duc Huynh (Kaka)</b></sub></a><br /><a href="https://github.com/jellydn/awesome-software-factories/commits?author=jellydn" title="Documentation">📖</a></td>
     </tr>
   </tbody>
 </table>
