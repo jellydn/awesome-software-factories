@@ -8,19 +8,19 @@
   "commitConvention": "angular",
   "contributors": [
     {
-      "login": "integry",
-      "name": "Rinalds Uzkalns",
-      "avatar_url": "https://avatars.githubusercontent.com/u/829273?v=4",
-      "profile": "https://propr.dev",
+      "login": "jellydn",
+      "name": "Dung Duc Huynh (Kaka)",
+      "avatar_url": "https://avatars.githubusercontent.com/u/870029?v=4",
+      "profile": "https://productsway.com/",
       "contributions": [
         "doc"
       ]
     },
     {
-      "login": "jellydn",
-      "name": "Dung Duc Huynh (Kaka)",
-      "avatar_url": "https://avatars.githubusercontent.com/u/870029?v=4",
-      "profile": "https://productsway.com/",
+      "login": "integry",
+      "name": "Rinalds Uzkalns",
+      "avatar_url": "https://avatars.githubusercontent.com/u/829273?v=4",
+      "profile": "https://propr.dev",
       "contributions": [
         "doc"
       ]
