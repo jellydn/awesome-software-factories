@@ -47,7 +47,7 @@ Tools with a documented integration interface for a specific factory lifecycle s
 
 ### Context and memory between stages
 
-- [ClickHouse Loom](https://github.com/ClickHouse/loom) ([software factory docs](https://loom.clickhouse.com/docs/use-cases/multi-agent)): Apache-2.0 self-hosted server that keeps shared memory, a code index and run history between the implementation and review stages. Agents reach it over MCP, HTTP, or the Python and TypeScript SDKs, each with a token scoped to a namespace, and a lesson that names a function or file comes back flagged when that code changes. It does not run agents, tests or approvals; the orchestrator, CI and human review stay in charge of those gates.
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) ([software factory docs](https://loom.clickhouse.com/docs/use-cases/multi-agent)): Apache-2.0 self-hosted server that keeps shared memory, a code index and run history between the implementation and review stages. Agents reach it over MCP, HTTP, or the Python and TypeScript SDKs, each with a token scoped to a namespace, and a lesson linked to a function or file comes back flagged once a later indexed commit changes that code. It does not run agents, tests or approvals; the orchestrator, CI and human review stay in charge of those gates.
 
 ## Open standards & specifications
 
