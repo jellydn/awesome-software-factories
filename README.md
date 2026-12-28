@@ -57,6 +57,8 @@ Focused articles, talks, and walkthroughs about **end-to-end software factories*
 
 ### Articles and technical write-ups
 
+- [From One Agent to a Software Factory: Scaling AI Coding Agents across Your Org (Dec 23, 2026)](https://www.infoq.com/news/2026/12/databricks-software-factory/) — InfoQ report on Databricks' QCon talk: ticket-based coordination, role-specific agents, sandbox permissions, risk-based human approvals, automated bug-to-PR workflows and end-to-end checks.
+
 - [How to build a software factory that self-improves — Ben Holmes (Dec 9, 2026)](https://www.warp.dev/blog/build-self-improving-software-factory) — Cost per merged PR, rubric-based run scoring, scheduled failure analysis and human-reviewed configuration improvement PRs; vendor implementation guide.
 - [Why dim software factories are the way forward — Tariq Shaukat (Dec 11, 2026)](https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/) — Risk-based human gates, deterministic checks protected from coding agents, and audit trails; Sonar-sponsored content, not independent editorial research.
 
