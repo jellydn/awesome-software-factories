@@ -45,6 +45,10 @@ Tools with a documented integration interface for a specific factory lifecycle s
 
 - [Triaghe](https://github.com/jdx/triaghe) — Self-hosted GitHub inbox with tested, deterministic rules for filtering bot activity, surfacing human review requests and failed checks, and identifying merge-ready PRs. Its read-only JSON API for service tokens can supply intake signals to factory workflows; human acknowledgment remains explicit. Runs on Cloudflare Workers and D1. Does not implement or orchestrate coding agents.
 
+### Review and validation
+
+- [Depot Review Agents](https://depot.dev/docs/review-agents/overview) ([CLI reference](https://depot.dev/docs/cli/reference/agent-checks)) — Hosted reviewers you define with a prompt, a model and the events that trigger them. Each run reads the diff and surrounding code in a sandbox, can run builds and tests, and returns a decision with findings. Integrates through GitHub checks and the `depot checks` CLI; your repository rules decide whether a failed check blocks a merge. Does not implement or orchestrate coding agents.
+
 ## Open standards & specifications
 
 Specifications for defining software factories, separate from the runtimes that execute them.
