@@ -45,6 +45,10 @@ Tools with a documented integration interface for a specific factory lifecycle s
 
 - [Triaghe](https://github.com/jdx/triaghe) — Self-hosted GitHub inbox with tested, deterministic rules for filtering bot activity, surfacing human review requests and failed checks, and identifying merge-ready PRs. Its read-only JSON API for service tokens can supply intake signals to factory workflows; human acknowledgment remains explicit. Runs on Cloudflare Workers and D1. Does not implement or orchestrate coding agents.
 
+### Verification
+
+- [Zipline](https://zipline.fast) ([MCP docs](https://zipline.fast/docs/mcp)) — Hosted Linux runners that execute a repository's GitHub Actions jobs. Its remote MCP server lets agents list runs, read job logs, rerun jobs and cancel runs; a person sets what an agent may do. Proprietary, with a monthly free allowance. Does not generate code, approve changes or orchestrate coding agents.
+
 ## Open standards & specifications
 
 Specifications for defining software factories, separate from the runtimes that execute them.
